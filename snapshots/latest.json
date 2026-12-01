@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "date": "2026-11-30",
-  "generated_at": "2026-11-30T09:50:44Z",
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T17:22:52Z",
   "tool_version": "0.4.0",
   "mode": "probe",
   "max_probes": 15,
@@ -9,15 +9,15 @@
   "providers": {
     "openrouter": {
       "status": "ok",
-      "discovered": 10,
-      "probes_sent": 10,
+      "discovered": 11,
+      "probes_sent": 11,
       "quota": {
         "daily_free_limit": 50,
         "daily_free_used": 0,
         "daily_free_remaining": 50,
         "read": "before probing",
         "note": "read once before probing, so this run's probes are not included; the provider's counter can also lag behind recent requests",
-        "remaining_estimate": 40
+        "remaining_estimate": 39
       }
     },
     "groq": {
@@ -27,9 +27,9 @@
     }
   },
   "summary": {
-    "models": 14,
-    "ok": 12,
-    "failed": 2,
+    "models": 15,
+    "ok": 9,
+    "failed": 6,
     "not_probed": 0
   },
   "models": [
@@ -42,11 +42,11 @@
       "supports_tools": true,
       "expiration_date": null,
       "days_until_expiry": null,
-      "status": "ok",
-      "failure_kind": null,
-      "ttft_ms": 1160,
-      "total_ms": 1273,
-      "error": null
+      "status": "429",
+      "failure_kind": "transient",
+      "ttft_ms": null,
+      "total_ms": 393,
+      "error": "Provider returned error"
     },
     {
       "key": "openrouter|nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -57,11 +57,11 @@
       "supports_tools": true,
       "expiration_date": null,
       "days_until_expiry": null,
-      "status": "ok",
-      "failure_kind": null,
-      "ttft_ms": 467,
-      "total_ms": 1142,
-      "error": null
+      "status": "error",
+      "failure_kind": "transient",
+      "ttft_ms": null,
+      "total_ms": 60013,
+      "error": "no token within 60s"
     },
     {
       "key": "openrouter|nvidia/nemotron-3.5-lightning:free",
@@ -74,8 +74,8 @@
       "days_until_expiry": null,
       "status": "ok",
       "failure_kind": null,
-      "ttft_ms": 145,
-      "total_ms": 313,
+      "ttft_ms": 506,
+      "total_ms": 607,
       "error": null
     },
     {
@@ -89,8 +89,8 @@
       "days_until_expiry": null,
       "status": "ok",
       "failure_kind": null,
-      "ttft_ms": 310,
-      "total_ms": 424,
+      "ttft_ms": 343,
+      "total_ms": 464,
       "error": null
     },
     {
@@ -102,11 +102,26 @@
       "supports_tools": true,
       "expiration_date": null,
       "days_until_expiry": null,
-      "status": "ok",
-      "failure_kind": null,
-      "ttft_ms": 253,
-      "total_ms": 268,
-      "error": null
+      "status": "429",
+      "failure_kind": "transient",
+      "ttft_ms": null,
+      "total_ms": 120,
+      "error": "Provider returned error"
+    },
+    {
+      "key": "openrouter|scaledown/toolcall:free",
+      "provider": "openrouter",
+      "id": "scaledown/toolcall:free",
+      "name": "ScaleDown: Toolcall (free)",
+      "context_length": 1000000,
+      "supports_tools": true,
+      "expiration_date": null,
+      "days_until_expiry": null,
+      "status": "400",
+      "failure_kind": "model",
+      "ttft_ms": null,
+      "total_ms": 63,
+      "error": "The toolcall model requires a non-empty 'tools' array; it can only respond with a tool choice"
     },
     {
       "key": "openrouter|google/gemma-4-26b-a4b-it:free",
@@ -120,7 +135,7 @@
       "status": "429",
       "failure_kind": "transient",
       "ttft_ms": null,
-      "total_ms": 88,
+      "total_ms": 150,
       "error": "Provider returned error"
     },
     {
@@ -135,7 +150,7 @@
       "status": "429",
       "failure_kind": "transient",
       "ttft_ms": null,
-      "total_ms": 101,
+      "total_ms": 116,
       "error": "Provider returned error"
     },
     {
@@ -149,8 +164,8 @@
       "days_until_expiry": null,
       "status": "ok",
       "failure_kind": null,
-      "ttft_ms": 242,
-      "total_ms": 294,
+      "ttft_ms": 192,
+      "total_ms": 285,
       "error": null
     },
     {
@@ -164,8 +179,8 @@
       "days_until_expiry": null,
       "status": "ok",
       "failure_kind": null,
-      "ttft_ms": 2567,
-      "total_ms": 2999,
+      "ttft_ms": 1626,
+      "total_ms": 2055,
       "error": null
     },
     {
@@ -179,8 +194,8 @@
       "days_until_expiry": null,
       "status": "ok",
       "failure_kind": null,
-      "ttft_ms": 123,
-      "total_ms": 250,
+      "ttft_ms": 199,
+      "total_ms": 569,
       "error": null
     },
     {
@@ -194,8 +209,8 @@
       "days_until_expiry": null,
       "status": "ok",
       "failure_kind": null,
-      "ttft_ms": 119,
-      "total_ms": 151,
+      "ttft_ms": 333,
+      "total_ms": 358,
       "error": null
     },
     {
@@ -209,8 +224,8 @@
       "days_until_expiry": null,
       "status": "ok",
       "failure_kind": null,
-      "ttft_ms": 209,
-      "total_ms": 224,
+      "ttft_ms": 255,
+      "total_ms": 270,
       "error": null
     },
     {
@@ -224,8 +239,8 @@
       "days_until_expiry": null,
       "status": "ok",
       "failure_kind": null,
-      "ttft_ms": 1026,
-      "total_ms": 1034,
+      "ttft_ms": 172,
+      "total_ms": 177,
       "error": null
     },
     {
@@ -239,16 +254,34 @@
       "days_until_expiry": null,
       "status": "ok",
       "failure_kind": null,
-      "ttft_ms": 226,
-      "total_ms": 236,
+      "ttft_ms": 327,
+      "total_ms": 336,
       "error": null
     }
   ],
   "diff": {
-    "previous_date": "2026-11-29",
-    "added": [],
+    "previous_date": "2026-11-30",
+    "added": [
+      "openrouter|scaledown/toolcall:free"
+    ],
     "removed": [],
-    "status_changed": [],
+    "status_changed": [
+      {
+        "key": "openrouter|baidu/ernie-5.5-flash-preview:free",
+        "from": "ok",
+        "to": "429"
+      },
+      {
+        "key": "openrouter|nvidia/nemotron-3-ultra-550b-a55b:free",
+        "from": "ok",
+        "to": "error"
+      },
+      {
+        "key": "openrouter|particle-ai/particle-1:free",
+        "from": "ok",
+        "to": "429"
+      }
+    ],
     "expiring_within_days": 14,
     "expiring_soon": []
   }
