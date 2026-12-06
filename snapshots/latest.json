@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "date": "2026-12-05",
-  "generated_at": "2026-12-05T09:01:03Z",
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T08:51:09Z",
   "tool_version": "0.4.0",
   "mode": "probe",
   "max_probes": 15,
@@ -28,8 +28,8 @@
   },
   "summary": {
     "models": 16,
-    "ok": 12,
-    "failed": 4,
+    "ok": 13,
+    "failed": 3,
     "not_probed": 0
   },
   "models": [
@@ -44,8 +44,8 @@
       "days_until_expiry": null,
       "status": "ok",
       "failure_kind": null,
-      "ttft_ms": 15899,
-      "total_ms": 15974,
+      "ttft_ms": 1381,
+      "total_ms": 1531,
       "error": null
     },
     {
@@ -59,8 +59,8 @@
       "days_until_expiry": null,
       "status": "ok",
       "failure_kind": null,
-      "ttft_ms": 961,
-      "total_ms": 2491,
+      "ttft_ms": 1148,
+      "total_ms": 2012,
       "error": null
     },
     {
@@ -74,8 +74,8 @@
       "days_until_expiry": null,
       "status": "ok",
       "failure_kind": null,
-      "ttft_ms": 116,
-      "total_ms": 174,
+      "ttft_ms": 178,
+      "total_ms": 260,
       "error": null
     },
     {
@@ -89,8 +89,8 @@
       "days_until_expiry": null,
       "status": "ok",
       "failure_kind": null,
-      "ttft_ms": 289,
-      "total_ms": 402,
+      "ttft_ms": 202,
+      "total_ms": 300,
       "error": null
     },
     {
@@ -104,8 +104,8 @@
       "days_until_expiry": null,
       "status": "ok",
       "failure_kind": null,
-      "ttft_ms": 8106,
-      "total_ms": 9271,
+      "ttft_ms": 517,
+      "total_ms": 525,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "status": "429",
       "failure_kind": "transient",
       "ttft_ms": null,
-      "total_ms": 64,
+      "total_ms": 57,
       "error": "Provider returned error"
     },
     {
@@ -150,7 +150,7 @@
       "status": "429",
       "failure_kind": "transient",
       "ttft_ms": null,
-      "total_ms": 74,
+      "total_ms": 75,
       "error": "Provider returned error"
     },
     {
@@ -162,11 +162,11 @@
       "supports_tools": true,
       "expiration_date": null,
       "days_until_expiry": null,
-      "status": "429",
-      "failure_kind": "transient",
-      "ttft_ms": null,
-      "total_ms": 50,
-      "error": "Provider returned error"
+      "status": "ok",
+      "failure_kind": null,
+      "ttft_ms": 189,
+      "total_ms": 201,
+      "error": null
     },
     {
       "key": "openrouter|recursive/flint-v1.1:free",
@@ -179,8 +179,8 @@
       "days_until_expiry": null,
       "status": "ok",
       "failure_kind": null,
-      "ttft_ms": 3304,
-      "total_ms": 3799,
+      "ttft_ms": 3840,
+      "total_ms": 4209,
       "error": null
     },
     {
@@ -194,8 +194,8 @@
       "days_until_expiry": null,
       "status": "ok",
       "failure_kind": null,
-      "ttft_ms": 336,
-      "total_ms": 788,
+      "ttft_ms": 285,
+      "total_ms": 653,
       "error": null
     },
     {
@@ -209,8 +209,8 @@
       "days_until_expiry": null,
       "status": "ok",
       "failure_kind": null,
-      "ttft_ms": 1722,
-      "total_ms": 1868,
+      "ttft_ms": 179,
+      "total_ms": 352,
       "error": null
     },
     {
@@ -224,8 +224,8 @@
       "days_until_expiry": null,
       "status": "ok",
       "failure_kind": null,
-      "ttft_ms": 284,
-      "total_ms": 310,
+      "ttft_ms": 219,
+      "total_ms": 245,
       "error": null
     },
     {
@@ -239,8 +239,8 @@
       "days_until_expiry": null,
       "status": "ok",
       "failure_kind": null,
-      "ttft_ms": 130,
-      "total_ms": 144,
+      "ttft_ms": 156,
+      "total_ms": 170,
       "error": null
     },
     {
@@ -254,8 +254,8 @@
       "days_until_expiry": null,
       "status": "ok",
       "failure_kind": null,
-      "ttft_ms": 399,
-      "total_ms": 406,
+      "ttft_ms": 53,
+      "total_ms": 56,
       "error": null
     },
     {
@@ -269,20 +269,20 @@
       "days_until_expiry": null,
       "status": "ok",
       "failure_kind": null,
-      "ttft_ms": 237,
-      "total_ms": 247,
+      "ttft_ms": 243,
+      "total_ms": 253,
       "error": null
     }
   ],
   "diff": {
-    "previous_date": "2026-12-04",
+    "previous_date": "2026-12-05",
     "added": [],
     "removed": [],
     "status_changed": [
       {
         "key": "openrouter|liquid/lfm-3-1.7b:free",
-        "from": "ok",
-        "to": "429"
+        "from": "429",
+        "to": "ok"
       }
     ],
     "expiring_within_days": 14,
