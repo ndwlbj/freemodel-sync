@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "date": "2026-12-07",
-  "generated_at": "2026-12-07T09:49:07Z",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T11:51:45Z",
   "tool_version": "0.4.0",
   "mode": "probe",
   "max_probes": 15,
@@ -44,8 +44,8 @@
       "days_until_expiry": null,
       "status": "ok",
       "failure_kind": null,
-      "ttft_ms": 865,
-      "total_ms": 1637,
+      "ttft_ms": 446,
+      "total_ms": 538,
       "error": null
     },
     {
@@ -59,8 +59,8 @@
       "days_until_expiry": null,
       "status": "ok",
       "failure_kind": null,
-      "ttft_ms": 194,
-      "total_ms": 307,
+      "ttft_ms": 148,
+      "total_ms": 235,
       "error": null
     },
     {
@@ -74,8 +74,8 @@
       "days_until_expiry": null,
       "status": "ok",
       "failure_kind": null,
-      "ttft_ms": 381,
-      "total_ms": 500,
+      "ttft_ms": 340,
+      "total_ms": 455,
       "error": null
     },
     {
@@ -87,11 +87,11 @@
       "supports_tools": true,
       "expiration_date": null,
       "days_until_expiry": null,
-      "status": "429",
-      "failure_kind": "transient",
-      "ttft_ms": null,
-      "total_ms": 8094,
-      "error": "Provider returned error"
+      "status": "ok",
+      "failure_kind": null,
+      "ttft_ms": 6933,
+      "total_ms": 6947,
+      "error": null
     },
     {
       "key": "openrouter|scaledown/toolcall:free",
@@ -105,7 +105,7 @@
       "status": "400",
       "failure_kind": "model",
       "ttft_ms": null,
-      "total_ms": 37,
+      "total_ms": 38,
       "error": "The toolcall model requires a non-empty 'tools' array; it can only respond with a tool choice"
     },
     {
@@ -120,7 +120,7 @@
       "status": "429",
       "failure_kind": "transient",
       "ttft_ms": null,
-      "total_ms": 74,
+      "total_ms": 91,
       "error": "Provider returned error"
     },
     {
@@ -135,7 +135,7 @@
       "status": "429",
       "failure_kind": "transient",
       "ttft_ms": null,
-      "total_ms": 152,
+      "total_ms": 76,
       "error": "Provider returned error"
     },
     {
@@ -147,11 +147,11 @@
       "supports_tools": true,
       "expiration_date": null,
       "days_until_expiry": null,
-      "status": "ok",
-      "failure_kind": null,
-      "ttft_ms": 146,
-      "total_ms": 214,
-      "error": null
+      "status": "429",
+      "failure_kind": "transient",
+      "ttft_ms": null,
+      "total_ms": 43,
+      "error": "Provider returned error"
     },
     {
       "key": "openrouter|recursive/flint-v1.1:free",
@@ -164,8 +164,8 @@
       "days_until_expiry": null,
       "status": "ok",
       "failure_kind": null,
-      "ttft_ms": 423,
-      "total_ms": 935,
+      "ttft_ms": 1790,
+      "total_ms": 2232,
       "error": null
     },
     {
@@ -179,8 +179,8 @@
       "days_until_expiry": null,
       "status": "ok",
       "failure_kind": null,
-      "ttft_ms": 403,
-      "total_ms": 912,
+      "ttft_ms": 353,
+      "total_ms": 842,
       "error": null
     },
     {
@@ -194,8 +194,8 @@
       "days_until_expiry": null,
       "status": "ok",
       "failure_kind": null,
-      "ttft_ms": 147,
-      "total_ms": 505,
+      "ttft_ms": 138,
+      "total_ms": 301,
       "error": null
     },
     {
@@ -209,8 +209,8 @@
       "days_until_expiry": null,
       "status": "ok",
       "failure_kind": null,
-      "ttft_ms": 158,
-      "total_ms": 184,
+      "ttft_ms": 277,
+      "total_ms": 302,
       "error": null
     },
     {
@@ -224,8 +224,8 @@
       "days_until_expiry": null,
       "status": "ok",
       "failure_kind": null,
-      "ttft_ms": 155,
-      "total_ms": 244,
+      "ttft_ms": 133,
+      "total_ms": 146,
       "error": null
     },
     {
@@ -239,8 +239,8 @@
       "days_until_expiry": null,
       "status": "ok",
       "failure_kind": null,
-      "ttft_ms": 374,
-      "total_ms": 382,
+      "ttft_ms": 142,
+      "total_ms": 150,
       "error": null
     },
     {
@@ -254,22 +254,25 @@
       "days_until_expiry": null,
       "status": "ok",
       "failure_kind": null,
-      "ttft_ms": 260,
-      "total_ms": 270,
+      "ttft_ms": 245,
+      "total_ms": 254,
       "error": null
     }
   ],
   "diff": {
-    "previous_date": "2026-12-06",
+    "previous_date": "2026-12-07",
     "added": [],
-    "removed": [
-      "openrouter|baidu/ernie-5.5-flash-preview:free"
-    ],
+    "removed": [],
     "status_changed": [
       {
-        "key": "openrouter|particle-ai/particle-1:free",
+        "key": "openrouter|liquid/lfm-3-1.7b:free",
         "from": "ok",
         "to": "429"
+      },
+      {
+        "key": "openrouter|particle-ai/particle-1:free",
+        "from": "429",
+        "to": "ok"
       }
     ],
     "expiring_within_days": 14,
