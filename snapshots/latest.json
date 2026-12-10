@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "date": "2026-12-09",
-  "generated_at": "2026-12-09T12:44:59Z",
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T15:22:07Z",
   "tool_version": "0.4.0",
   "mode": "probe",
   "max_probes": 15,
@@ -9,15 +9,15 @@
   "providers": {
     "openrouter": {
       "status": "ok",
-      "discovered": 12,
-      "probes_sent": 12,
+      "discovered": 11,
+      "probes_sent": 11,
       "quota": {
         "daily_free_limit": 50,
         "daily_free_used": 0,
         "daily_free_remaining": 50,
         "read": "before probing",
         "note": "read once before probing, so this run's probes are not included; the provider's counter can also lag behind recent requests",
-        "remaining_estimate": 38
+        "remaining_estimate": 39
       }
     },
     "groq": {
@@ -27,9 +27,9 @@
     }
   },
   "summary": {
-    "models": 16,
-    "ok": 12,
-    "failed": 4,
+    "models": 15,
+    "ok": 13,
+    "failed": 2,
     "not_probed": 0
   },
   "models": [
@@ -45,7 +45,7 @@
       "status": "ok",
       "failure_kind": null,
       "ttft_ms": null,
-      "total_ms": 426,
+      "total_ms": 5493,
       "error": null
     },
     {
@@ -59,8 +59,8 @@
       "days_until_expiry": null,
       "status": "ok",
       "failure_kind": null,
-      "ttft_ms": 451,
-      "total_ms": 1099,
+      "ttft_ms": 421,
+      "total_ms": 859,
       "error": null
     },
     {
@@ -74,8 +74,8 @@
       "days_until_expiry": null,
       "status": "ok",
       "failure_kind": null,
-      "ttft_ms": 217,
-      "total_ms": 398,
+      "ttft_ms": 145,
+      "total_ms": 253,
       "error": null
     },
     {
@@ -89,24 +89,9 @@
       "days_until_expiry": null,
       "status": "ok",
       "failure_kind": null,
-      "ttft_ms": 288,
-      "total_ms": 408,
+      "ttft_ms": 305,
+      "total_ms": 409,
       "error": null
-    },
-    {
-      "key": "openrouter|particle-ai/particle-1:free",
-      "provider": "openrouter",
-      "id": "particle-ai/particle-1:free",
-      "name": "Particle AI: Particle-1 (free)",
-      "context_length": 1048576,
-      "supports_tools": true,
-      "expiration_date": null,
-      "days_until_expiry": null,
-      "status": "429",
-      "failure_kind": "transient",
-      "ttft_ms": null,
-      "total_ms": 8080,
-      "error": "Provider returned error"
     },
     {
       "key": "openrouter|scaledown/toolcall:free",
@@ -120,7 +105,7 @@
       "status": "400",
       "failure_kind": "model",
       "ttft_ms": null,
-      "total_ms": 28,
+      "total_ms": 51,
       "error": "The toolcall model requires a non-empty 'tools' array; it can only respond with a tool choice"
     },
     {
@@ -132,11 +117,11 @@
       "supports_tools": true,
       "expiration_date": null,
       "days_until_expiry": null,
-      "status": "429",
-      "failure_kind": "transient",
-      "ttft_ms": null,
-      "total_ms": 90,
-      "error": "Provider returned error"
+      "status": "ok",
+      "failure_kind": null,
+      "ttft_ms": 435,
+      "total_ms": 446,
+      "error": null
     },
     {
       "key": "openrouter|google/gemma-4-31b-it:free",
@@ -150,7 +135,7 @@
       "status": "429",
       "failure_kind": "transient",
       "ttft_ms": null,
-      "total_ms": 73,
+      "total_ms": 151,
       "error": "Provider returned error"
     },
     {
@@ -164,8 +149,8 @@
       "days_until_expiry": null,
       "status": "ok",
       "failure_kind": null,
-      "ttft_ms": 140,
-      "total_ms": 196,
+      "ttft_ms": 1286,
+      "total_ms": 1464,
       "error": null
     },
     {
@@ -179,8 +164,8 @@
       "days_until_expiry": null,
       "status": "ok",
       "failure_kind": null,
-      "ttft_ms": 3072,
-      "total_ms": 3573,
+      "ttft_ms": 497,
+      "total_ms": 1152,
       "error": null
     },
     {
@@ -194,8 +179,8 @@
       "days_until_expiry": null,
       "status": "ok",
       "failure_kind": null,
-      "ttft_ms": 277,
-      "total_ms": 807,
+      "ttft_ms": 338,
+      "total_ms": 967,
       "error": null
     },
     {
@@ -209,8 +194,8 @@
       "days_until_expiry": null,
       "status": "ok",
       "failure_kind": null,
-      "ttft_ms": 118,
-      "total_ms": 245,
+      "ttft_ms": 131,
+      "total_ms": 261,
       "error": null
     },
     {
@@ -224,8 +209,8 @@
       "days_until_expiry": null,
       "status": "ok",
       "failure_kind": null,
-      "ttft_ms": 129,
-      "total_ms": 155,
+      "ttft_ms": 136,
+      "total_ms": 163,
       "error": null
     },
     {
@@ -239,8 +224,8 @@
       "days_until_expiry": null,
       "status": "ok",
       "failure_kind": null,
-      "ttft_ms": 231,
-      "total_ms": 245,
+      "ttft_ms": 212,
+      "total_ms": 212,
       "error": null
     },
     {
@@ -254,8 +239,8 @@
       "days_until_expiry": null,
       "status": "ok",
       "failure_kind": null,
-      "ttft_ms": 331,
-      "total_ms": 338,
+      "ttft_ms": 848,
+      "total_ms": 857,
       "error": null
     },
     {
@@ -269,27 +254,22 @@
       "days_until_expiry": null,
       "status": "ok",
       "failure_kind": null,
-      "ttft_ms": 226,
-      "total_ms": 235,
+      "ttft_ms": 242,
+      "total_ms": 253,
       "error": null
     }
   ],
   "diff": {
-    "previous_date": "2026-12-08",
-    "added": [
-      "openrouter|meta/muse-ember-1.1:free"
+    "previous_date": "2026-12-09",
+    "added": [],
+    "removed": [
+      "openrouter|particle-ai/particle-1:free"
     ],
-    "removed": [],
     "status_changed": [
       {
-        "key": "openrouter|liquid/lfm-3-1.7b:free",
+        "key": "openrouter|google/gemma-4-26b-a4b-it:free",
         "from": "429",
         "to": "ok"
-      },
-      {
-        "key": "openrouter|particle-ai/particle-1:free",
-        "from": "ok",
-        "to": "429"
       }
     ],
     "expiring_within_days": 14,
